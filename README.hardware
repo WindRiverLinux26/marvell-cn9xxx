@@ -9,7 +9,6 @@ Table of Contents
 3. BSP Features
 4. BSP Notes
 
-
 1. Supported Boards
 ===================
 
@@ -20,7 +19,7 @@ This BSP supports the following boards:
 2. Change History
 =================
 
-  - 2025/09 (LINUXPG-2297): Wind River Linux 10.25 RCPL1, add marvell-cn96xx (TX2) support based on Marvell SDK12 (Linux v6.6)
+  - 2026/11 (LINUXPG-2931): Wind River Linux 10.26 RCPL2, add marvell-cn96xx (TX2) support based on Marvell SDK13 (Linux v6.18)
 
 3. BSP Features
 ===============
@@ -86,12 +85,4 @@ in a different environment it may possibly have some issues.
 	Board Revision: 	R2
 	Board Serial:		CN9600-CRB-BOARD-PR2-CM-R2P5-040
 	BootLoader:		U-Boot
-	BootLoader Version:     U-Boot 2023.01-12.24.05, Build: SDK12.24.05
-
-4.3 Cypress flash
------------------
-
-Based on some customer requests, we porting some patches for the Cypress
-s25fl064l flash to WRLinux. However, as we don't have the corresponding
-hardware to validate the s25fl064l flash, we don't officially support this
-flash.
+	BootLoader Version:     U-Boot 2023.01-13.26.10, Build: SDK13.26.10
